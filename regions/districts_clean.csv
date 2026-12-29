@@ -1,0 +1,262 @@
+District,Region,Old region,Population,Poverty rate (%),Poor people,Households,Homes with electricity,Electricity (%)
+Jomoro,Western,Western,126576,31.2,39492,39438,35005,88.8
+Ellembelle,Western,Western,120893,33.3,40257,37206,32496,87.3
+Nzema East,Western,Western,94621,38.2,36145,28386,23452,82.6
+Ahanta West,Western,Western,153140,27.2,41654,47288,44975,95.1
+Effia Kwesimintsim,Western,Western,173975,9.3,16180,53717,52995,98.7
+Sekondi Takoradi,Western,Western,245382,10.4,25520,73876,72536,98.2
+Shama,Western,Western,117224,22.0,25789,33056,30611,92.6
+Wassa East,Western,Western,99641,38.0,37864,28938,23544,81.4
+Mpohor,Western,Western,52028,31.4,16337,17173,15163,88.3
+Tarkwa-Nsuaem,Western,Western,219109,18.2,39878,68128,64234,94.3
+Prestea/Huni Valley,Western,Western,229301,29.5,67644,66036,58980,89.3
+Wassa Amenfi East,Western,Western,179696,35.5,63792,52972,43443,82.0
+Wassa Amenfi Central,Western,Western,117999,37.6,44368,34088,26688,78.3
+Wassa Amenfi West,Western,Western,131000,24.9,32619,40483,32784,81.0
+Komenda Edina Eguafo Abirem,Central,Central,166017,25.1,41670,47896,44529,93.0
+Cape Coast,Central,Central,189925,12.9,24500,58692,57108,97.3
+Abura Asebu Kwamankese,Central,Central,124465,28.0,34850,37163,34435,92.7
+Mfantsiman,Central,Central,168905,24.0,40537,53079,48411,91.2
+Ekumfi,Central,Central,56741,31.5,17873,16939,15360,90.7
+Gomoa West,Central,Central,129512,28.3,36652,38570,34623,89.8
+Effutu,Central,Central,108816,21.7,23613,32009,30646,95.7
+Gomoa Central,Central,Central,82592,18.8,15527,25410,23788,93.6
+Gomoa East,Central,Central,308697,14.4,44452,85450,82738,96.8
+Awutu Senya East,Central,Central,236527,10.6,25072,67455,65972,97.8
+Awutu Senya,Central,Central,161460,22.5,36328,47049,43366,92.2
+Agona East,Central,Central,98637,25.9,25547,28960,24437,84.4
+Agona West,Central,Central,136569,21.0,28679,43799,39397,89.9
+Asikuma Odoben Brakwa,Central,Central,126993,29.0,36828,35205,30097,85.5
+Ajumako Enyan Essiam,Central,Central,120586,29.6,35693,37241,34152,91.7
+Assin South,Central,Central,105995,27.4,29043,29606,25996,87.8
+Twifo Heman Lower Denkyira,Central,Central,66075,32.1,21210,17875,16091,90.0
+Twifo Ati Morkwa,Central,Central,100851,34.1,34390,26636,22087,82.9
+Assin Fosu,Central,Central,88753,18.1,16064,26647,24557,92.2
+Assin North,Central,Central,80539,31.9,25692,21820,17598,80.7
+Upper Denkyira East,Central,Central,110141,24.3,26764,31971,28018,87.6
+Upper Denkyira West,Central,Central,91025,24.5,22301,28368,25237,89.0
+Ga South,Greater Accra,Greater Accra,350121,15.8,55319,100056,93230,93.2
+Weija Gbawe,Greater Accra,Greater Accra,213674,8.7,18590,63098,60972,96.6
+Ga Central,Greater Accra,Greater Accra,332232,8.3,27575,100221,98494,98.3
+Ablekuma North,Greater Accra,Greater Accra,159208,8.3,13214,54138,53322,98.5
+Ablekuma West,Greater Accra,Greater Accra,153490,8.9,13661,49001,48648,99.3
+Ablekuma Central,Greater Accra,Greater Accra,169145,9.4,15900,56744,55917,98.5
+Accra,Greater Accra,Greater Accra,284124,11.1,31538,97937,96412,98.4
+Korle Klottey,Greater Accra,Greater Accra,68633,10.6,7275,25228,24364,96.6
+Ayawaso Central,Greater Accra,Greater Accra,94831,12.2,11569,32611,31751,97.4
+Ayawaso East,Greater Accra,Greater Accra,53004,15.4,8163,16859,16522,98.0
+Ayawaso North,Greater Accra,Greater Accra,63386,13.9,8811,21070,20871,99.1
+La Dade-Kotopon,Greater Accra,Greater Accra,140264,8.9,12483,47449,46048,97.0
+Ledzokuku,Greater Accra,Greater Accra,217304,11.3,24555,72340,70800,97.9
+Krowor,Greater Accra,Greater Accra,143012,12.4,17733,47485,46592,98.1
+Adentan,Greater Accra,Greater Accra,265971,8.3,22076,82599,79057,95.7
+Ayawaso West,Greater Accra,Greater Accra,75303,9.3,7003,22173,21341,96.2
+Okaikoi North,Greater Accra,Greater Accra,160446,11.1,17810,53074,52431,98.8
+Ga North,Greater Accra,Greater Accra,235292,10.5,24706,75111,72851,97.0
+Ga West,Greater Accra,Greater Accra,314299,10.5,33001,88386,85040,96.2
+Ga East,Greater Accra,Greater Accra,283379,10.1,28621,90752,86871,95.7
+La Nkwantanang Madina,Greater Accra,Greater Accra,220757,11.3,24946,71483,68969,96.5
+Kpone Katamanso,Greater Accra,Greater Accra,412828,10.5,43347,121229,114343,94.3
+Ashaiman,Greater Accra,Greater Accra,208060,7.5,15604,67303,65377,97.1
+Tema West,Greater Accra,Greater Accra,196224,8.2,16090,61407,58933,96.0
+Tema,Greater Accra,Greater Accra,177924,11.6,20639,54861,52676,96.0
+Ningo-Prampram,Greater Accra,Greater Accra,204673,19.4,39707,56216,50364,89.6
+Shai-Osudoku,Greater Accra,Greater Accra,105610,23.5,24818,30526,27300,89.4
+Ada West,Greater Accra,Greater Accra,76087,40.1,30511,18277,15133,82.8
+Ada East,Greater Accra,Greater Accra,76411,28.2,21548,20737,18348,88.5
+South Tongu,Volta,Volta,113114,32.4,36649,31592,27765,87.9
+Anloga,Volta,Volta,94895,31.6,29987,26853,21367,79.6
+Keta,Volta,Volta,78862,25.2,19873,24515,20012,81.6
+Ketu South,Volta,Volta,253122,25.6,64799,72417,60191,83.1
+Ketu North,Volta,Volta,114993,27.2,31278,35092,27393,78.1
+Akatsi North,Volta,Volta,32755,39.3,12873,9261,7070,76.3
+Akatsi South,Volta,Volta,92133,30.1,27732,27973,22973,82.1
+Central Tongu,Volta,Volta,83284,36.0,29982,21128,17999,85.2
+North Tongu,Volta,Volta,111410,38.4,42781,30900,26814,86.8
+Ho West,Volta,Volta,83172,27.9,23205,24881,21590,86.8
+Adaklu,Volta,Volta,38649,33.2,12831,10274,7750,75.4
+Agortime-Ziope,Volta,Volta,39553,25.7,10165,13113,10690,81.5
+Ho,Volta,Volta,180142,12.5,22518,59450,55590,93.5
+South Dayi,Volta,Volta,57518,29.0,16680,16287,13851,85.0
+Afadzato South,Volta,Volta,73146,32.5,23772,21523,18010,83.7
+North Dayi,Volta,Volta,39268,30.1,11820,12601,9936,78.9
+Kpando,Volta,Volta,58552,23.4,13701,17798,15870,89.2
+Hohoe,Volta,Volta,114472,18.8,21521,35408,33113,93.5
+Birim South,Eastern,Eastern,35654,24.9,8878,10619,9522,89.7
+Birim Central,Eastern,Eastern,76302,11.9,9080,23666,22590,95.5
+Achiase,Eastern,Eastern,56348,29.9,16848,16593,14514,87.5
+Asene Manso Akroso,Eastern,Eastern,77498,25.7,19917,23807,20749,87.2
+West Akim,Eastern,Eastern,117681,23.7,27890,37643,32584,86.6
+Upper West Akim,Eastern,Eastern,95855,29.7,28469,29837,24658,82.6
+Ayensuano,Eastern,Eastern,94594,29.1,27527,28640,25269,88.2
+Nsawam Adoagyiri,Eastern,Eastern,155597,13.0,20228,47942,44940,93.7
+Akwapim South,Eastern,Eastern,76922,19.4,14923,22627,19590,86.6
+Akwapim North,Eastern,Eastern,105315,20.1,21168,30517,27311,89.5
+Okere,Eastern,Eastern,51675,24.0,12402,15017,12995,86.5
+New Juaben South,Eastern,Eastern,129741,8.5,11028,45190,44150,97.7
+New Juaben North,Eastern,Eastern,88716,10.6,9404,26925,25660,95.3
+Suhum,Eastern,Eastern,126403,17.6,22247,39891,36550,91.6
+Abuakwa North,Eastern,Eastern,76195,15.7,11963,23217,20813,89.6
+Abuakwa South,Eastern,Eastern,89051,21.1,18790,26653,23375,87.7
+Denkyembuor,Eastern,Eastern,77029,18.1,13942,24099,22357,92.8
+Akyemansa,Eastern,Eastern,91038,23.6,21485,26774,24650,92.1
+Kwaebibirem,Eastern,Eastern,121698,19.6,23853,37075,33704,90.9
+Birim North,Eastern,Eastern,82669,18.3,15128,24817,22853,92.1
+Atiwa West,Eastern,Eastern,61219,18.9,11570,17872,15984,89.4
+Atiwa East,Eastern,Eastern,64647,18.4,11895,19665,18093,92.0
+Fanteakwa South,Eastern,Eastern,54634,21.7,11856,17412,15638,89.8
+Yilo Krobo,Eastern,Eastern,122398,21.5,26316,36246,34427,95.0
+Lower Manya Krobo,Eastern,Eastern,121849,19.8,24126,36018,33793,93.8
+Asuogyaman,Eastern,Eastern,101256,21.8,22074,29629,26978,91.1
+Upper Manya Krobo,Eastern,Eastern,70612,32.7,23090,18226,14030,77.0
+Fanteakwa North,Eastern,Eastern,56987,28.9,16469,16443,12854,78.2
+Kwahu South,Eastern,Eastern,79851,28.8,22997,23420,18363,78.4
+Kwahu West,Eastern,Eastern,145429,15.1,21960,44890,40829,91.0
+Kwahu East,Eastern,Eastern,80233,29.4,23589,22407,18027,80.5
+Kwahu Afram Plains South,Eastern,Eastern,74002,39.1,28935,19414,10193,52.5
+Kwahu Afram Plains North,Eastern,Eastern,66555,48.5,32279,17614,7403,42.0
+Amansie South,Ashanti,Ashanti,113155,30.3,34286,39632,34905,88.1
+Amansie Central,Ashanti,Ashanti,93052,28.6,26613,29335,23283,79.4
+Akrofuom,Ashanti,Ashanti,49291,37.0,18238,15613,9073,58.1
+Adansi South,Ashanti,Ashanti,85200,35.0,29820,24102,17320,71.9
+Adansi Asokwa,Ashanti,Ashanti,71844,32.4,23277,18948,15562,82.1
+Obuasi East,Ashanti,Ashanti,92401,13.1,12105,27776,27032,97.3
+Obuasi,Ashanti,Ashanti,104297,11.1,11577,31689,30935,97.6
+Adansi North,Ashanti,Ashanti,54155,19.7,10669,14990,13683,91.3
+Bekwai,Ashanti,Ashanti,137967,19.4,26766,38309,35060,91.5
+Amansie West,Ashanti,Ashanti,112627,31.0,34914,33128,30492,92.0
+Atwima Kwanwoma,Ashanti,Ashanti,234846,13.8,32409,64312,60227,93.6
+Bosomtwi,Ashanti,Ashanti,165180,16.1,26594,46102,42182,91.5
+Bosome Freho,Ashanti,Ashanti,62259,31.3,19487,16794,15167,90.3
+Asante Akim Central,Ashanti,Ashanti,91673,16.9,15493,28113,24770,88.1
+Asante Akim South,Ashanti,Ashanti,123633,24.6,30414,33697,28557,84.7
+Asante Akim North,Ashanti,Ashanti,85202,26.0,22153,26364,20227,76.7
+Sekyere Kumawu,Ashanti,Ashanti,64396,23.9,15391,16639,13653,82.1
+Sekyere East,Ashanti,Ashanti,74789,17.3,12938,20095,17975,89.5
+Juaben,Ashanti,Ashanti,63929,20.9,13361,18166,15698,86.4
+Ejisu,Ashanti,Ashanti,180723,13.5,24398,50294,45392,90.3
+Oforikrom,Ashanti,Ashanti,213126,10.0,21313,52249,50082,95.9
+Asokwa,Ashanti,Ashanti,125642,6.3,7915,39205,37997,96.9
+Kumasi,Ashanti,Ashanti,443981,8.9,39514,136564,131667,96.4
+Kwadaso,Ashanti,Ashanti,154526,9.5,14680,46651,44902,96.3
+Suame,Ashanti,Ashanti,136290,8.7,11857,43128,42086,97.6
+Old Tafo,Ashanti,Ashanti,114368,9.2,10522,35011,34171,97.6
+Asokore Mampong,Ashanti,Ashanti,191402,11.3,21628,53390,51774,97.0
+Kwabre East,Ashanti,Ashanti,296814,10.6,31462,78637,74121,94.3
+Afigya Kwabre South,Ashanti,Ashanti,234667,13.0,30507,62651,59120,94.4
+Atwima Nwabiagya North,Ashanti,Ashanti,155025,13.5,20928,40593,37977,93.6
+Atwima Nwabiagya South,Ashanti,Ashanti,161893,12.5,20237,45377,42313,93.2
+Atwima Mponua,Ashanti,Ashanti,155254,25.1,38969,43268,33538,77.5
+Ahafo Ano South West,Ashanti,Ashanti,65770,31.9,20981,17603,10356,58.8
+Ahafo Ano North,Ashanti,Ashanti,92742,26.5,24577,24847,16117,64.9
+Ahafo Ano South East,Ashanti,Ashanti,63468,31.8,20183,16182,10333,63.9
+Offinso North,Ashanti,Ashanti,83440,34.3,28620,20626,14246,69.1
+Offinso,Ashanti,Ashanti,137272,23.5,32259,34637,29074,83.9
+Afigya Kwabre North,Ashanti,Ashanti,73330,25.2,18479,18517,15679,84.7
+Sekyere South,Ashanti,Ashanti,120076,22.6,27137,29844,24598,82.4
+Mampong,Ashanti,Ashanti,116632,22.5,26242,31077,26385,84.9
+Ejura Sekyedumase,Ashanti,Ashanti,137672,25.0,34418,31726,25450,80.2
+Sekyere Central,Ashanti,Ashanti,73228,39.8,29145,18127,11278,62.2
+Sekyere Afram Plains,Ashanti,Ashanti,33226,50.5,16779,7801,2130,27.3
+Aowin,Western North,Western,133257,37.1,49438,37676,25148,66.7
+Sefwi Akontombra,Western North,Western,66689,32.9,21941,17430,12174,69.8
+Suaman,Western North,Western,38268,24.5,9376,9923,7492,75.5
+Bodi,Western North,Western,65748,25.8,16963,16651,12628,75.8
+Sefwi Wiawso,Western North,Western,151220,18.6,28127,41501,36877,88.9
+Bibiani Anhwiaso Bekwai,Western North,Western,167971,18.9,31747,46178,43167,93.5
+Juaboso,Western North,Western,88814,24.5,21759,24383,18933,77.6
+Bia West,Western North,Western,115881,33.3,38588,31515,19841,63.0
+Bia East,Western North,Western,53073,37.5,19902,14691,7995,54.4
+Asunafo South,Ahafo,Brong Ahafo,91693,26.1,23932,23981,17660,73.6
+Asunafo North,Ahafo,Brong Ahafo,151258,26.2,39630,41910,32176,76.8
+Asutifi South,Ahafo,Brong Ahafo,67334,26.6,17911,18611,14306,76.9
+Asutifi North,Ahafo,Brong Ahafo,73556,23.2,17065,19895,15715,79.0
+Tano North,Ahafo,Brong Ahafo,93838,21.6,20269,25877,19267,74.5
+Tano South,Ahafo,Brong Ahafo,86989,23.7,20616,22404,16908,75.5
+Dormaa West,Bono,Brong Ahafo,47913,23.2,11116,12198,9383,76.9
+Dormaa Central,Bono,Brong Ahafo,112702,15.8,17807,30471,26201,86.0
+Dormaa East,Bono,Brong Ahafo,67899,19.5,13240,18221,14471,79.4
+Sunyani,Bono,Brong Ahafo,193595,10.9,21102,56547,51658,91.4
+Sunyani West,Bono,Brong Ahafo,136022,17.6,23940,37093,31610,85.2
+Berekum East,Bono,Brong Ahafo,106252,12.6,13388,32376,29934,92.5
+Berekum West,Bono,Brong Ahafo,49464,14.8,7321,13943,11960,85.8
+Jaman South,Bono,Brong Ahafo,109768,15.6,17124,27615,24618,89.1
+Jaman North,Bono,Brong Ahafo,116529,14.5,16897,24196,21417,88.5
+Tain,Bono,Brong Ahafo,115568,21.5,24847,27465,19810,72.1
+Wenchi,Bono,Brong Ahafo,124758,23.6,29443,30746,24474,79.6
+Banda,Bono,Brong Ahafo,28179,35.7,10060,6993,5279,75.5
+Nkoranza South,Bono East,Brong Ahafo,114642,18.0,20636,29558,23496,79.5
+Techiman,Bono East,Brong Ahafo,243335,9.8,23847,66933,61065,91.2
+Nkoranza North,Bono East,Brong Ahafo,56468,25.8,14569,13981,8632,61.7
+Techiman North,Bono East,Brong Ahafo,102529,15.0,15379,25653,21039,82.0
+Atebubu Amantin,Bono East,Brong Ahafo,144947,28.8,41745,31532,22962,72.8
+Sene West,Bono East,Brong Ahafo,70104,26.8,18788,16616,10374,62.4
+Sene East,Bono East,Brong Ahafo,72081,49.5,35680,14507,6564,45.2
+Pru West,Bono East,Brong Ahafo,69820,38.3,26741,13947,10223,73.3
+Pru East,Bono East,Brong Ahafo,100840,30.3,30555,20917,15626,74.7
+Kintampo South,Bono East,Brong Ahafo,88384,26.0,22980,20861,14196,68.1
+Kintampo North,Bono East,Brong Ahafo,140250,28.1,39410,34001,26230,77.1
+Biakoye,Oti,Volta,71827,34.2,24565,20346,14827,72.9
+Jasikan,Oti,Volta,59695,30.2,18028,17536,13408,76.5
+Kadjebi,Oti,Volta,73959,27.2,20117,19104,14566,76.2
+Krachi East,Oti,Volta,110435,41.2,45499,25297,17914,70.8
+Krachi West,Oti,Volta,61128,37.4,22862,12620,8032,63.6
+Krachi Nchumuru,Oti,Volta,79934,47.2,37729,15785,9618,60.9
+Nkwanta South,Oti,Volta,135936,42.8,58181,31626,23593,74.6
+Nkwanta North (Kpassa),Oti,Volta,126096,55.2,69605,22424,17050,76.0
+Guan,Oti,Volta,28238,28.1,7935,9186,7751,84.4
+Kpandai,Northern,Northern,126213,48.6,61340,25262,19602,77.6
+Nanumba South,Northern,Northern,106374,46.3,49251,17309,9978,57.6
+Nanumba North,Northern,Northern,188680,41.5,78302,30612,22780,74.4
+Zabzugu,Northern,Northern,82846,42.7,35375,13735,8774,63.9
+Tatale Sanguli,Northern,Northern,74805,52.4,39198,12973,5796,44.7
+Saboba,Northern,Northern,95683,46.0,44014,15432,7938,51.4
+Yendi,Northern,Northern,154421,38.3,59143,28647,21514,75.1
+Mion,Northern,Northern,94930,53.4,50693,15393,7104,46.2
+Nanton,Northern,Northern,50767,39.9,20256,9514,8278,87.0
+Tamale,Northern,Northern,374744,21.0,78696,88966,86784,97.5
+Sagnarigu,Northern,Northern,341711,18.7,63900,73633,72132,98.0
+Tolon,Northern,Northern,118090,57.5,67902,18295,15859,86.7
+Kumbungu,Northern,Northern,110586,45.0,49764,17762,15171,85.4
+Savelugu,Northern,Northern,122888,41.1,50507,23082,20257,87.8
+Karaga,Northern,Northern,114225,50.5,57684,19531,14541,74.5
+Gushegu,Northern,Northern,153965,51.5,79292,27625,12438,45.0
+Bole,Savannah,Northern,115800,37.2,43078,30132,19470,64.6
+Sawla Tuna Kalba,Savannah,Northern,112664,54.2,61064,22662,7561,33.4
+North Gonja,Savannah,Northern,61443,58.4,35883,11336,6917,61.0
+West Gonja,Savannah,Northern,63449,39.7,25189,13006,10128,77.9
+Central Gonja,Savannah,Northern,142762,61.8,88227,21590,13354,61.9
+East Gonja,Savannah,Northern,117755,38.8,45689,26670,17858,67.0
+North East Gonja,Savannah,Northern,39404,60.4,23800,7642,3862,50.5
+Mamprugu Moagduri,North East,Northern,68746,44.5,30592,14221,11301,79.5
+West Mamprusi,North East,Northern,175755,41.5,72938,30429,25552,84.0
+East Mamprusi,North East,Northern,188006,54.7,102839,27136,19727,72.7
+Bunkpurugu Nakpanduri,North East,Northern,82384,38.3,31553,14123,9984,70.7
+Yunyoo Nasuan,North East,Northern,56879,56.9,32364,8501,2558,30.1
+Chereponi,North East,Northern,87176,53.8,46901,13643,8829,64.7
+Builsa South,Upper East,Upper East,36575,55.1,20153,7943,2694,33.9
+Builsa North,Upper East,Upper East,56571,39.7,22459,13551,5529,40.8
+Kasena Nankana,Upper East,Upper East,99895,33.8,33765,23162,14153,61.1
+Kasena Nankana West,Upper East,Upper East,90735,53.6,48634,19616,8316,42.4
+Bolgatanga,Upper East,Upper East,142509,20.2,28787,33747,30661,90.9
+Talensi,Upper East,Upper East,87021,56.2,48906,17721,9423,53.2
+Bolgatanga East,Upper East,Upper East,38824,24.9,9667,8166,6284,77.0
+Bongo,Upper East,Upper East,116431,54.0,62873,21576,12388,57.4
+Nabdam,Upper East,Upper East,53039,68.6,36385,8876,4551,51.3
+Bawku West,Upper East,Upper East,144189,47.6,68634,26854,11536,43.0
+Binduri,Upper East,Upper East,76679,53.8,41253,15498,6427,41.5
+Bawku,Upper East,Upper East,119458,23.6,28192,24794,20586,83.0
+Garu,Upper East,Upper East,71774,44.7,32083,13252,4903,37.0
+Tempane,Upper East,Upper East,86993,50.7,44105,15569,5264,33.8
+Pusiga,Upper East,Upper East,80533,40.8,32857,13912,7813,56.2
+Wa West,Upper West,Upper West,96957,61.9,60016,17742,7243,40.8
+Wa East,Upper West,Upper West,91457,48.7,44540,17813,9472,53.2
+Wa,Upper West,Upper West,200672,16.5,33111,49479,46902,94.8
+Nadowli Kaleo,Upper West,Upper West,77057,40.6,31285,14734,8833,59.9
+Daffiama Bussie Issa,Upper West,Upper West,38754,38.7,14998,7276,5137,70.6
+Sissala East,Upper West,Upper West,80619,28.8,23218,19255,16015,83.2
+Sissala West,Upper West,Upper West,63828,32.3,20616,14587,12635,86.6
+Jirapa,Upper West,Upper West,91279,50.1,45731,16451,10145,61.7
+Lawra,Upper West,Upper West,58433,39.5,23081,11953,7434,62.2
+Lambussie Karni,Upper West,Upper West,51118,44.2,22594,10935,6663,60.9
+Nandom,Upper West,Upper West,51328,31.8,16322,9859,8489,86.1
